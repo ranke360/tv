@@ -96,690 +96,366 @@
     ],
   "esporte": [
     {
-      "name": "Combate",
-      "subtitle": "AO VIVO! MUNDO DA LUTA #405 COM SERGIO CUNHA | Combate.globo",
-      "time": "12:30",
-      "date": "2026-12-01",
-      "videoId": "w-mFtDjkCC0",
-      "thumb": "https://i.ytimg.com/vi/w-mFtDjkCC0/maxresdefault.jpg",
-      "duracao": "00:47:26"
-    },
-    {
-      "name": "ge tv",
-      "subtitle": "AO VIVO: CAMPINAS X SUZANO | SUPERLIGA MASCULINA 2026/27 | ge tv",
-      "time": "13:00",
-      "date": "2026-12-01",
-      "videoId": "C2Es-jgaAtk",
-      "thumb": "https://i.ytimg.com/vi/C2Es-jgaAtk/maxresdefault.jpg",
-      "duracao": "02:11:01"
-    },
-    {
-      "name": "ge tv",
-      "subtitle": "AO VIVO! GRÊMIO, INTER, MIRASSOL, BOTAFOGO...QUEM VAI CAIR? | Denilson show | ge tv",
-      "time": "15:30",
-      "date": "2026-12-01",
-      "videoId": "PjdJ_d6EStI",
-      "thumb": "https://i.ytimg.com/vi/PjdJ_d6EStI/maxresdefault.jpg",
-      "duracao": "02:02:52"
-    },
-    {
-      "name": "Canal GOAT",
-      "subtitle": "AL ETTIFAQ X AL HILAL | JOGO COMPLETO | SAUDI PRO LEAGUE",
-      "time": "09:00",
-      "date": "2026-12-02",
-      "videoId": "JoFhvKLe7Jg",
-      "thumb": "https://i.ytimg.com/vi/JoFhvKLe7Jg/maxresdefault.jpg",
-      "duracao": "02:12:38"
-    },
-    {
-      "name": "SportyNet",
-      "subtitle": "COMO X CREMONESE: AO VIVO E COM IMAGENS | OITAVAS DE FINAL | COPA DA ITÁLIA",
-      "time": "12:00",
-      "date": "2026-12-02",
-      "videoId": "X-JbwimDIlU",
-      "thumb": "https://i.ytimg.com/vi/X-JbwimDIlU/maxresdefault.jpg",
-      "duracao": "02:14:29"
-    },
-    {
-      "name": "ESPN Brasil",
-      "subtitle": "BOURNEMOUTH X BRIGHTON AO VIVO: JOGO DA PREMIER LEAGUE COM IMAGENS E DE GRAÇA | ESPN",
-      "time": "12:10",
-      "date": "2026-12-02",
-      "videoId": "_inY_dZjKZ0",
-      "thumb": "https://i.ytimg.com/vi/_inY_dZjKZ0/maxresdefault.jpg",
-      "duracao": "01:21:50"
-    },
-    {
-      "name": "ge tv",
-      "subtitle": "AO VIVO: MONTE CARMELO X NORDE VÔLEI | SUPERLIGA MASCULINA 2026/27 | ge tv",
-      "time": "13:00",
-      "date": "2026-12-02",
-      "videoId": "KOJw9KSSlHI",
-      "thumb": "https://i.ytimg.com/vi/KOJw9KSSlHI/maxresdefault.jpg",
-      "duracao": "02:11:02"
-    },
-    {
-      "name": "ge tv",
-      "subtitle": "SANTOS X BOTAFOGO | AO VIVO E COM IMAGENS | BRASILEIRÃO 2026 | ge tv",
-      "time": "15:00",
-      "date": "2026-12-02",
-      "videoId": "02_dR_Gcyik",
-      "thumb": "https://i.ytimg.com/vi/02_dR_Gcyik/maxresdefault.jpg",
-      "duracao": "00:52:30"
-    },
-    {
-      "name": "NBA Brasil",
-      "subtitle": "Lakers x Pelicans, Hornets x Celtics, Wolves e mais jogos no CrunchTime I NBA AO VIVO COM IMAGENS",
-      "time": "17:00",
-      "date": "2026-12-02",
-      "videoId": "KJu429V7rjY",
-      "thumb": "https://i.ytimg.com/vi/KJu429V7rjY/maxresdefault.jpg",
-      "duracao": "03:08:33"
-    },
-    {
-      "name": "SportyNet",
-      "subtitle": "TOLUCA x CRUZ AZUL: AO VIVO, COM IMAGENS E EXCLUSIVO| SEMIFINAL (IDA) |CAMPEONATO MEXICANO",
-      "time": "17:30",
-      "date": "2026-12-02",
-      "videoId": "LNOJkGQM9H4",
-      "thumb": "https://i.ytimg.com/vi/LNOJkGQM9H4/maxresdefault.jpg",
-      "duracao": "02:15:07"
-    },
-    {
-      "name": "Canal GOAT",
-      "subtitle": "AL HILAL X AL DIRIYAH | AO VIVO E COM IMAGENS | SAUDI PRO LEAGUE",
-      "time": "09:00",
+      "name": "UOL Esporte",
+      "subtitle": "FIM DE PAPO | 3 DE DEZEMBRO",
+      "time": "18:00",
       "date": "2026-12-03",
-      "videoId": "CrYqo3-ODTE",
-      "thumb": "https://i.ytimg.com/vi/CrYqo3-ODTE/maxresdefault.jpg",
-      "duracao": "02:09:56"
+      "videoId": "sRDWyEi5BV8",
+      "thumb": "https://i.ytimg.com/vi/sRDWyEi5BV8/maxresdefault.jpg",
+      "duracao": "01:32:10"
     },
     {
-      "name": "SportyNet",
-      "subtitle": "JUVENTUS X SASSUOLO: AO VIVO E COM IMAGENS | OITAVAS DE FINAL | COPA DA ITÁLIA",
-      "time": "11:30",
+      "name": "ge tv",
+      "subtitle": "AO VIVO: PRÊMIO DO CAMPEONATO BRASILEIRO 2026 | ge tv",
+      "time": "20:00",
       "date": "2026-12-03",
-      "videoId": "LDLOLuMC-kk",
-      "thumb": "https://i.ytimg.com/vi/LDLOLuMC-kk/maxresdefault.jpg",
+      "videoId": "CsXeNe5kzsg",
+      "thumb": "https://i.ytimg.com/vi/CsXeNe5kzsg/maxresdefault.jpg",
       "duracao": "02:10:53"
     },
     {
       "name": "ge tv",
       "subtitle": "AO VIVO: KANSAS CITY CHIEFS X LOS ANGELES RAMS | NFL 2026/27 | SEMANA 13 | ge tv",
-      "time": "17:00",
+      "time": "22:00",
       "date": "2026-12-03",
       "videoId": "GAbj5A8wUgQ",
       "thumb": "https://i.ytimg.com/vi/GAbj5A8wUgQ/maxresdefault.jpg",
-      "duracao": "02:52:39"
+      "duracao": "02:11:45"
     },
     {
       "name": "Combate",
       "subtitle": "AO VIVO! UFC BJJ 13 | DUAS PRIMEIRAS LUTAS | Combate.globo",
-      "time": "17:00",
+      "time": "22:00",
       "date": "2026-12-03",
       "videoId": "gq4DWM_gEe8",
       "thumb": "https://i.ytimg.com/vi/gq4DWM_gEe8/maxresdefault.jpg",
-      "duracao": "01:12:32"
+      "duracao": "01:06:41"
     },
     {
-      "name": "SportyNet",
-      "subtitle": "MONTERREY x CHIVAS GUADAJARA: AO VIVO, COM IMAGENS E EXCLUSIVO| SEMIFINAL (IDA) |CAMPEONATO MEXICANO",
-      "time": "19:00",
-      "date": "2026-12-03",
-      "videoId": "yFgvLgxbjbY",
-      "thumb": "https://i.ytimg.com/vi/yFgvLgxbjbY/maxresdefault.jpg",
-      "duracao": "02:15:07"
-    },
-    {
-      "name": "Canal GOAT",
-      "subtitle": "AL NASSR X AL QADSIAH | AO VIVO E COM IMAGENS | SAUDI PRO LEAGUE",
-      "time": "09:00",
+      "name": "UOL Esporte",
+      "subtitle": "FIM DE PAPO | 4 DE DEZEMBRO",
+      "time": "18:00",
       "date": "2026-12-04",
-      "videoId": "69a8qJD_q3E",
-      "thumb": "https://i.ytimg.com/vi/69a8qJD_q3E/maxresdefault.jpg",
-      "duracao": "02:08:42"
+      "videoId": "lorJMAc1Jw0",
+      "thumb": "https://i.ytimg.com/vi/lorJMAc1Jw0/maxresdefault.jpg",
+      "duracao": "01:32:10"
     },
     {
-      "name": "SportyNet",
-      "subtitle": "PISA x SAMPDORIA: AO VIVO, COM IMAGENS E EXCLUSIVO | RODADA 15 | SÉRIE B ITALIANA",
-      "time": "11:15",
+      "name": "UFC Brasil",
+      "subtitle": "Shooto Brasil 142: Guersone x Castro | AO VIVO E COM IMAGENS",
+      "time": "20:00",
       "date": "2026-12-04",
-      "videoId": "rtQd50xMbqE",
-      "thumb": "https://i.ytimg.com/vi/rtQd50xMbqE/maxresdefault.jpg",
-      "duracao": "02:10:11"
+      "videoId": "C1yIywp6mU4",
+      "thumb": "https://i.ytimg.com/vi/C1yIywp6mU4/maxresdefault.jpg",
+      "duracao": "02:33:01"
     },
     {
-      "name": "Combate",
-      "subtitle": "AO VIVO! OKTAGON COMBAT 99 | QUATRO PRIMEIRAS LUTAS | Combate.globo",
-      "time": "09:00",
+      "name": "Esporte na Band",
+      "subtitle": "AO VIVO E COM IMAGENS: TCR - CLASSIFICAÇÃO | ETAPA DE EL PINAR | 05/12/2026",
+      "time": "17:00",
       "date": "2026-12-05",
-      "videoId": "ATt-Q-szwBM",
-      "thumb": "https://i.ytimg.com/vi/ATt-Q-szwBM/maxresdefault.jpg",
-      "duracao": "01:25:34"
+      "videoId": "N49wXYLM7aw",
+      "thumb": "https://i.ytimg.com/vi/N49wXYLM7aw/maxresdefault.jpg",
+      "duracao": "00:34:25"
     },
     {
-      "name": "SportyNet",
-      "subtitle": "VILLAREAL X REAL SOCIEDAD: AO VIVO, COM IMAGENS E EXCLUSIVO | LALIGA | RODADA 15",
-      "time": "09:45",
+      "name": "Gazeta Esportiva",
+      "subtitle": "AO VIVO E COM IMAGENS: QUALY | ETAPA DE EL PINAR | BRADESCO TCR SOUTH AMERICA 2026",
+      "time": "17:00",
       "date": "2026-12-05",
-      "videoId": "m4TdA41T38Q",
-      "thumb": "https://i.ytimg.com/vi/m4TdA41T38Q/maxresdefault.jpg",
-      "duracao": "02:18:58"
+      "videoId": "Ktz0XjBbzwk",
+      "thumb": "https://i.ytimg.com/vi/Ktz0XjBbzwk/maxresdefault.jpg",
+      "duracao": "01:00:55"
     },
     {
       "name": "Metrópoles Esportes",
       "subtitle": "ICASA x VILA REAL - FINAL TAÇA FARES LOPES 2026 - AO VIVO E COM IMAGENS - 05.12.26",
-      "time": "12:30",
+      "time": "17:30",
       "date": "2026-12-05",
       "videoId": "MjFqy7psaCg",
       "thumb": "https://i.ytimg.com/vi/MjFqy7psaCg/maxresdefault.jpg",
-      "duracao": "02:26:49"
+      "duracao": "02:19:48"
+    },
+    {
+      "name": "UFC Brasil",
+      "subtitle": "Pós-Show | UFC Arábia Saudita: Adesanya x Magomedov",
+      "time": "18:00",
+      "date": "2026-12-05",
+      "videoId": "Gl1zucQGWT0",
+      "thumb": "https://i.ytimg.com/vi/Gl1zucQGWT0/maxresdefault.jpg",
+      "duracao": "00:16:16"
     },
     {
       "name": "Combate",
       "subtitle": "AO VIVO! FMS 9 | TRÊS PRIMEIRAS LUTAS Combate.globo",
-      "time": "14:00",
+      "time": "19:00",
       "date": "2026-12-05",
       "videoId": "bzhd_Pz-7N8",
       "thumb": "https://i.ytimg.com/vi/bzhd_Pz-7N8/maxresdefault.jpg",
-      "duracao": "01:20:11"
+      "duracao": "00:45:11"
     },
     {
       "name": "LNFTV",
       "subtitle": "JOGO AO VIVO E COM IMAGENS | LNF CRESOL 2026 | MAGNUS X JOINVILLE | FINAL - IDA",
-      "time": "14:00",
+      "time": "19:00",
       "date": "2026-12-05",
       "videoId": "sp0DERlvz74",
       "thumb": "https://i.ytimg.com/vi/sp0DERlvz74/maxresdefault.jpg",
-      "duracao": "02:23:49"
+      "duracao": "02:12:05"
     },
     {
-      "name": "SportyNet",
-      "subtitle": "CRUZ AZUL x TOLUCA: AO VIVO, COM IMAGENS E EXCLUSIVO| QUARTAS DE FINAL (VOLTA) |CAMPEONATO MEXICANO",
-      "time": "19:00",
-      "date": "2026-12-05",
-      "videoId": "NmyFWDxmH7A",
-      "thumb": "https://i.ytimg.com/vi/NmyFWDxmH7A/maxresdefault.jpg",
-      "duracao": "02:15:08"
-    },
-    {
-      "name": "SportyNet",
-      "subtitle": "JUVENTUS X UDINESE: AO VIVO E COM IMAGENS | RODADA 14 | SERIE A",
-      "time": "09:00",
-      "date": "2026-12-06",
-      "videoId": "Hl6Jn7taeb4",
-      "thumb": "https://i.ytimg.com/vi/Hl6Jn7taeb4/maxresdefault.jpg",
-      "duracao": null
-    },
-    {
-      "name": "LNFTV",
-      "subtitle": "JOGO AO VIVO E COM IMAGENS | LNF SILVER 2026 | VASCO X ACEL | FINAL - VOLTA",
-      "time": "09:00",
-      "date": "2026-12-06",
-      "videoId": "LFE9RKe1XiU",
-      "thumb": "https://i.ytimg.com/vi/LFE9RKe1XiU/maxresdefault.jpg",
-      "duracao": "02:14:52"
-    },
-    {
-      "name": "ge tv",
-      "subtitle": "AO VIVO: GRÊMIO X PALMEIRAS | FINAL | COPA DO BRASIL 2026 | ge tv",
-      "time": "09:30",
-      "date": "2026-12-06",
-      "videoId": "QE3W-jo8a5E",
-      "thumb": "https://i.ytimg.com/vi/QE3W-jo8a5E/maxresdefault.jpg",
-      "duracao": "02:27:14"
-    },
-    {
-      "name": "Metrópoles Esportes",
-      "subtitle": "TREZE x SERRA BRANCA - FINAL COPA PARAÍBA 2026 - AO VIVO E COM IMAGENS - 06.12.26",
-      "time": "11:30",
-      "date": "2026-12-06",
-      "videoId": "eqqoF6mo6HY",
-      "thumb": "https://i.ytimg.com/vi/eqqoF6mo6HY/maxresdefault.jpg",
-      "duracao": "02:19:00"
-    },
-    {
-      "name": "SportyNet",
-      "subtitle": "FIORENTINA X CAGLARI: AO VIVO E COM IMAGENS | RODADA 14 | SERIE A",
-      "time": "11:15",
+      "name": "UOL Esporte",
+      "subtitle": "FIM DE PAPO | 7 DE DEZEMBRO",
+      "time": "18:00",
       "date": "2026-12-07",
-      "videoId": "rgfpRpMq0Q8",
-      "thumb": "https://i.ytimg.com/vi/rgfpRpMq0Q8/maxresdefault.jpg",
-      "duracao": "02:10:53"
+      "videoId": "GknMgF3JA9A",
+      "thumb": "https://i.ytimg.com/vi/GknMgF3JA9A/maxresdefault.jpg",
+      "duracao": "01:32:10"
     },
     {
-      "name": "TNT Sports Brasil",
-      "subtitle": "ASTON VILLA X PSG | AO VIVO E COM IMAGENS | FASE DE LIGA | RODADA 6 | CHAMPIONS LEAGUE 2026/27",
-      "time": "10:15",
+      "name": "UOL Esporte",
+      "subtitle": "POLE POSITION | 7 DE DEZEMBRO",
+      "time": "20:00",
+      "date": "2026-12-07",
+      "videoId": "O7ODRrAu7o8",
+      "thumb": "https://i.ytimg.com/vi/O7ODRrAu7o8/maxresdefault.jpg",
+      "duracao": "01:06:46"
+    },
+    {
+      "name": "UOL Esporte",
+      "subtitle": "CARTÃO VERMELHO | 8 DE DEZEMBRO",
+      "time": "18:00",
       "date": "2026-12-08",
-      "videoId": "L_rADa7pM2Y",
-      "thumb": "https://i.ytimg.com/vi/L_rADa7pM2Y/maxresdefault.jpg",
-      "duracao": "02:02:53"
+      "videoId": "uEYibEcbWig",
+      "thumb": "https://i.ytimg.com/vi/uEYibEcbWig/maxresdefault.jpg",
+      "duracao": "01:06:46"
     },
     {
-      "name": "ge tv",
-      "subtitle": "AO VIVO: PALMEIRAS X TOLUCA | QUARTAS DE FINAL | MUNDIAL DE CLUBES 2026 | ge tv",
-      "time": "09:00",
+      "name": "UOL Esporte",
+      "subtitle": "FIM DE PAPO | 9 DE DEZEMBRO",
+      "time": "18:00",
       "date": "2026-12-09",
-      "videoId": "Af_VvBE0rxk",
-      "thumb": "https://i.ytimg.com/vi/Af_VvBE0rxk/maxresdefault.jpg",
-      "duracao": "02:16:09"
+      "videoId": "IEEwNzxhGKQ",
+      "thumb": "https://i.ytimg.com/vi/IEEwNzxhGKQ/maxresdefault.jpg",
+      "duracao": "01:04:40"
     },
     {
-      "name": "TNT Sports Brasil",
-      "subtitle": "LIVERPOOL X PORTO | AO VIVO E COM IMAGENS | FASE DE LIGA | RODADA 6 | CHAMPIONS LEAGUE 2026/27",
-      "time": "10:15",
-      "date": "2026-12-09",
-      "videoId": "FSO9hLCrIdo",
-      "thumb": "https://i.ytimg.com/vi/FSO9hLCrIdo/maxresdefault.jpg",
-      "duracao": "02:00:07"
+      "name": "UOL Esporte",
+      "subtitle": "FIM DE PAPO | 10 DE DEZEMBRO",
+      "time": "18:00",
+      "date": "2026-12-10",
+      "videoId": "3w_6eagJew8",
+      "thumb": "https://i.ytimg.com/vi/3w_6eagJew8/maxresdefault.jpg",
+      "duracao": "01:04:40"
     },
     {
-      "name": "SportyNet",
-      "subtitle": "PALERMO x CREMONESE: AO VIVO, COM IMAGENS E EXCLUSIVO | RODADA 16 | SÉRIE B ITALIANA",
-      "time": "11:00",
-      "date": "2026-12-09",
-      "videoId": "cbgzREfYIYM",
-      "thumb": "https://i.ytimg.com/vi/cbgzREfYIYM/maxresdefault.jpg",
-      "duracao": "02:10:12"
+      "name": "UOL Esporte",
+      "subtitle": "FIM DE PAPO | 11 DE DEZEMBRO",
+      "time": "18:00",
+      "date": "2026-12-11",
+      "videoId": "LH-HJKp3liM",
+      "thumb": "https://i.ytimg.com/vi/LH-HJKp3liM/maxresdefault.jpg",
+      "duracao": "01:04:40"
     },
     {
       "name": "LNFTV",
       "subtitle": "JOGO AO VIVO E COM IMAGENS | LNF CRESOL 2026 | JOINVILLE X MAGNUS | FINAL - VOLTA",
-      "time": "13:30",
+      "time": "18:30",
       "date": "2026-12-12",
       "videoId": "ZwzqE3eDYrQ",
       "thumb": "https://i.ytimg.com/vi/ZwzqE3eDYrQ/maxresdefault.jpg",
-      "duracao": "02:16:20"
+      "duracao": "02:06:07"
     },
     {
       "name": "NBA Brasil",
       "subtitle": "Warriors x Cavaliers, Magic x 76ers, Wolves e mais jogos no CrunchTime I NBA AO VIVO COM IMAGENS",
-      "time": "15:00",
+      "time": "20:00",
       "date": "2026-12-12",
       "videoId": "HNGtSGtIF0E",
       "thumb": "https://i.ytimg.com/vi/HNGtSGtIF0E/maxresdefault.jpg",
-      "duracao": "03:08:33"
+      "duracao": "03:00:25"
     },
     {
       "name": "NBA Brasil",
       "subtitle": "Pelicans x Lakers, Warriors x Grizzlies, Bulls e mais jogos no CrunchTime I NBA AO VIVO COM IMAGENS",
-      "time": "16:30",
+      "time": "21:30",
       "date": "2026-12-14",
       "videoId": "s7_Hahb1GBQ",
       "thumb": "https://i.ytimg.com/vi/s7_Hahb1GBQ/maxresdefault.jpg",
-      "duracao": "03:16:09"
+      "duracao": "03:00:25"
     },
     {
       "name": "NBA Brasil",
       "subtitle": "Warriors x Pacers, Spurs x Raptors, Knicks e mais jogos no CrunchTime I NBA AO VIVO COM IMAGENS",
-      "time": "16:00",
+      "time": "21:00",
       "date": "2026-12-16",
       "videoId": "YfMsx_K8D9g",
       "thumb": "https://i.ytimg.com/vi/YfMsx_K8D9g/maxresdefault.jpg",
-      "duracao": "03:08:34"
+      "duracao": "03:00:25"
     },
     {
-      "name": "Canal GOAT",
-      "subtitle": "AL ITTIHAD X AL SHABAB | AO VIVO E COM IMAGENS | SAUDI PRO LEAGUE",
-      "time": "09:20",
+      "name": "NBA Brasil",
+      "subtitle": "Bulls x Mavericks, Blazers x Hornets e Magic x Hawks no CrunchTime I NBA AO VIVO COM IMAGENS",
+      "time": "21:00",
       "date": "2026-12-19",
-      "videoId": "9PDzCd5P9pQ",
-      "thumb": "https://i.ytimg.com/vi/9PDzCd5P9pQ/maxresdefault.jpg",
-      "duracao": "02:08:42"
+      "videoId": "pZAnwrjXaZ8",
+      "thumb": "https://i.ytimg.com/vi/pZAnwrjXaZ8/maxresdefault.jpg",
+      "duracao": "03:00:25"
+    },
+    {
+      "name": "NBA Brasil",
+      "subtitle": "Wizards x Nets, Suns, Grizzlies, Spurs, Rockets e mais jogos no CrunchTime I NBA AO VIVO COM IMAGENS",
+      "time": "17:30",
+      "date": "2026-12-20",
+      "videoId": "Z62hAvslqZU",
+      "thumb": "https://i.ytimg.com/vi/Z62hAvslqZU/maxresdefault.jpg",
+      "duracao": "03:00:25"
     }
   ],
   "noticia": [
     {
-      "name": "Revista Oeste",
-      "subtitle": "OESTE SEM FILTRO | 01/12/2026",
-      "time": "12:45",
-      "date": "2026-12-01",
-      "videoId": "7WorUN-n7TA",
-      "thumb": "https://i.ytimg.com/vi/7WorUN-n7TA/maxresdefault.jpg",
-      "duracao": "03:26:22"
-    },
-    {
-      "name": "CNN Brasil",
-      "subtitle": "AO VIVO: HORA H - 01/12/2026",
-      "time": "12:55",
-      "date": "2026-12-01",
-      "videoId": "rOKjfqy0QbQ",
-      "thumb": "https://i.ytimg.com/vi/rOKjfqy0QbQ/maxresdefault.jpg",
-      "duracao": "01:07:27"
-    },
-    {
-      "name": "Jovem Pan News",
-      "subtitle": "OS PINGOS NOS IS - 01/12/26",
-      "time": "13:00",
-      "date": "2026-12-01",
-      "videoId": "evCoOrHusGo",
-      "thumb": "https://i.ytimg.com/vi/evCoOrHusGo/maxresdefault.jpg",
-      "duracao": "01:48:37"
-    },
-    {
-      "name": "SBT News",
-      "subtitle": "JORNAL DO SBT NEWS | 01/12/2026",
-      "time": "13:30",
-      "date": "2026-12-01",
-      "videoId": "6pdaGaD5uKY",
-      "thumb": "https://i.ytimg.com/vi/6pdaGaD5uKY/maxresdefault.jpg",
-      "duracao": "01:33:16"
-    },
-    {
-      "name": "Record News",
-      "subtitle": "Esporte Record News - 01/12/2026",
-      "time": "13:40",
-      "date": "2026-12-01",
-      "videoId": "y_-NVlsfJ4Q",
-      "thumb": "https://i.ytimg.com/vi/y_-NVlsfJ4Q/maxresdefault.jpg",
-      "duracao": "00:07:56"
-    },
-    {
-      "name": "Record News",
-      "subtitle": "News 19 Horas - 01/12/2026",
-      "time": "13:55",
-      "date": "2026-12-01",
-      "videoId": "uAph-Xu5has",
-      "thumb": "https://i.ytimg.com/vi/uAph-Xu5has/maxresdefault.jpg",
-      "duracao": "00:26:02"
-    },
-    {
-      "name": "Record News",
-      "subtitle": "Elas com a Bola - 01/12/2026",
-      "time": "14:40",
-      "date": "2026-12-01",
-      "videoId": "bKZiJaej76s",
-      "thumb": "https://i.ytimg.com/vi/bKZiJaej76s/maxresdefault.jpg",
-      "duracao": "00:14:06"
-    },
-    {
-      "name": "CNN Brasil",
-      "subtitle": "AO VIVO: CNN PRIME TIME - 01/12/2026",
-      "time": "15:00",
-      "date": "2026-12-01",
-      "videoId": "19Si0SZoTfw",
-      "thumb": "https://i.ytimg.com/vi/19Si0SZoTfw/maxresdefault.jpg",
-      "duracao": "00:55:18"
-    },
-    {
-      "name": "Jovem Pan News",
-      "subtitle": "JORNAL JOVEM PAN - 01/12/26",
-      "time": "15:15",
-      "date": "2026-12-01",
-      "videoId": "EdfWRiLhjcE",
-      "thumb": "https://i.ytimg.com/vi/EdfWRiLhjcE/maxresdefault.jpg",
-      "duracao": "01:43:32"
-    },
-    {
-      "name": "SBT News",
-      "subtitle": "NEWS NOITE | 01/12/2026",
-      "time": "15:30",
-      "date": "2026-12-01",
-      "videoId": "uHhet_c9MS0",
-      "thumb": "https://i.ytimg.com/vi/uHhet_c9MS0/maxresdefault.jpg",
-      "duracao": "02:28:11"
-    },
-    {
-      "name": "Revista Oeste",
-      "subtitle": "CONVERSA COM CARLOS JORDY, DEPUTADO FEDERAL",
-      "time": "15:30",
-      "date": "2026-12-01",
-      "videoId": "sdoZJcvGQDE",
-      "thumb": "https://i.ytimg.com/vi/sdoZJcvGQDE/maxresdefault.jpg",
-      "duracao": "01:36:21"
-    },
-    {
-      "name": "Record News",
-      "subtitle": "Jornal da Record News - 01/12/2026",
-      "time": "15:55",
-      "date": "2026-12-01",
-      "videoId": "XXn66WZ1iLs",
-      "thumb": "https://i.ytimg.com/vi/XXn66WZ1iLs/maxresdefault.jpg",
-      "duracao": "00:26:04"
-    },
-    {
-      "name": "CNN Brasil",
-      "subtitle": "AO VIVO: WW - 01/12/2026",
+      "name": "CNN Brasil Money",
+      "subtitle": "AO VIVO: FECHAMENTO DE MERCADO - 03/12/2026 | CNN MONEY",
       "time": "17:00",
-      "date": "2026-12-01",
-      "videoId": "kAH7uolz7TY",
-      "thumb": "https://i.ytimg.com/vi/kAH7uolz7TY/maxresdefault.jpg",
-      "duracao": "00:52:09"
-    },
-    {
-      "name": "Record News",
-      "subtitle": "News das 10 - 01/12/2026",
-      "time": "17:05",
-      "date": "2026-12-01",
-      "videoId": "6w5tPL_jq2A",
-      "thumb": "https://i.ytimg.com/vi/6w5tPL_jq2A/maxresdefault.jpg",
-      "duracao": "00:17:03"
-    },
-    {
-      "name": "CNN Brasil",
-      "subtitle": "AO VIVO: O GRANDE DEBATE - 01/12/2026",
-      "time": "18:00",
-      "date": "2026-12-01",
-      "videoId": "iUFr7Z5idmA",
-      "thumb": "https://i.ytimg.com/vi/iUFr7Z5idmA/maxresdefault.jpg",
-      "duracao": "00:24:32"
-    },
-    {
-      "name": "CNN Brasil",
-      "subtitle": "AO VIVO: JAVIER MILEI NO CNN ENTREVISTA ESPECIAL - 01/12/2026",
-      "time": "18:30",
-      "date": "2026-12-01",
-      "videoId": "7UhkiqvsjW8",
-      "thumb": "https://i.ytimg.com/vi/7UhkiqvsjW8/maxresdefault.jpg",
-      "duracao": "00:40:23"
-    },
-    {
-      "name": "Jovem Pan News",
-      "subtitle": "TEMPO REAL - 02/12/2026",
-      "time": "09:00",
-      "date": "2026-12-02",
-      "videoId": "s0VtPlj0PiQ",
-      "thumb": "https://i.ytimg.com/vi/s0VtPlj0PiQ/maxresdefault.jpg",
-      "duracao": "01:47:04"
+      "date": "2026-12-03",
+      "videoId": "tzJC36MZXu0",
+      "thumb": "https://i.ytimg.com/vi/tzJC36MZXu0/maxresdefault.jpg",
+      "duracao": "01:28:05"
     },
     {
       "name": "Revista Oeste",
-      "subtitle": "FAROESTE À BRASILEIRA - 02/12/2026",
-      "time": "09:00",
-      "date": "2026-12-02",
-      "videoId": "dvYxLyhNXp4",
-      "thumb": "https://i.ytimg.com/vi/dvYxLyhNXp4/maxresdefault.jpg",
-      "duracao": "02:04:33"
-    },
-    {
-      "name": "UOL",
-      "subtitle": "UOL News 2ª Edição com Natália Mota, Daniela Lima, João Paulo Charleaux e Thaís Bilenky",
-      "time": "11:00",
-      "date": "2026-12-02",
-      "videoId": "qI9tz1AGz9o",
-      "thumb": "https://i.ytimg.com/vi/qI9tz1AGz9o/maxresdefault.jpg",
-      "duracao": "02:09:47"
-    },
-    {
-      "name": "SBT News",
-      "subtitle": "PODER EXPRESSO | 02/12/2026",
-      "time": "11:00",
-      "date": "2026-12-02",
-      "videoId": "U74S9sCmxuw",
-      "thumb": "https://i.ytimg.com/vi/U74S9sCmxuw/maxresdefault.jpg",
-      "duracao": "02:29:50"
-    },
-    {
-      "name": "Jovem Pan News",
-      "subtitle": "3 EM 1 - 02/12/2026",
-      "time": "11:00",
-      "date": "2026-12-02",
-      "videoId": "5ykt3pC6jik",
-      "thumb": "https://i.ytimg.com/vi/5ykt3pC6jik/maxresdefault.jpg",
-      "duracao": "01:57:42"
-    },
-    {
-      "name": "Revista Oeste",
-      "subtitle": "JORNAL DA OESTE SEGUNDA EDIÇÃO, COM GEISIANE FREITAS | 02/12/2026",
-      "time": "11:00",
-      "date": "2026-12-02",
-      "videoId": "eWOhuYct9zU",
-      "thumb": "https://i.ytimg.com/vi/eWOhuYct9zU/maxresdefault.jpg",
-      "duracao": "01:47:45"
-    },
-    {
-      "name": "Revista Oeste",
-      "subtitle": "OESTE SEM FILTRO | 02/12/2026",
-      "time": "12:45",
-      "date": "2026-12-02",
-      "videoId": "V2R3LygTXS4",
-      "thumb": "https://i.ytimg.com/vi/V2R3LygTXS4/maxresdefault.jpg",
-      "duracao": "03:26:22"
-    },
-    {
-      "name": "Jovem Pan News",
-      "subtitle": "OS PINGOS NOS IS - 02/12/26",
-      "time": "13:00",
-      "date": "2026-12-02",
-      "videoId": "2hQcHbI0N24",
-      "thumb": "https://i.ytimg.com/vi/2hQcHbI0N24/maxresdefault.jpg",
-      "duracao": "01:48:37"
-    },
-    {
-      "name": "SBT News",
-      "subtitle": "JORNAL DO SBT NEWS | 02/12/2026",
-      "time": "13:30",
-      "date": "2026-12-02",
-      "videoId": "ED7BrwrY2iQ",
-      "thumb": "https://i.ytimg.com/vi/ED7BrwrY2iQ/maxresdefault.jpg",
-      "duracao": "01:33:16"
-    },
-    {
-      "name": "Jovem Pan News",
-      "subtitle": "JORNAL JOVEM PAN - 02/12/26",
-      "time": "15:15",
-      "date": "2026-12-02",
-      "videoId": "q2mXCzGSq2s",
-      "thumb": "https://i.ytimg.com/vi/q2mXCzGSq2s/maxresdefault.jpg",
-      "duracao": "01:43:32"
-    },
-    {
-      "name": "SBT News",
-      "subtitle": "NEWS NOITE | 02/12/2026",
-      "time": "15:30",
-      "date": "2026-12-02",
-      "videoId": "5kJ-oH3G6Sk",
-      "thumb": "https://i.ytimg.com/vi/5kJ-oH3G6Sk/maxresdefault.jpg",
-      "duracao": "02:28:11"
+      "subtitle": "OESTE SEM FILTRO | 03/12/2026",
+      "time": "17:45",
+      "date": "2026-12-03",
+      "videoId": "Az1XXwieZi8",
+      "thumb": "https://i.ytimg.com/vi/Az1XXwieZi8/maxresdefault.jpg",
+      "duracao": "02:50:15"
     },
     {
       "name": "CNN Brasil",
-      "subtitle": "AO VIVO: CNN MADRUGADA - 02/12/2026",
-      "time": "19:00",
-      "date": "2026-12-02",
-      "videoId": "n9Geq-RlQJU",
-      "thumb": "https://i.ytimg.com/vi/n9Geq-RlQJU/maxresdefault.jpg",
-      "duracao": "00:36:23"
-    },
-    {
-      "name": "SBT News",
-      "subtitle": "SBT NOTÍCIAS | 02/12/2026",
-      "time": "19:00",
-      "date": "2026-12-02",
-      "videoId": "31D8EspaJvM",
-      "thumb": "https://i.ytimg.com/vi/31D8EspaJvM/maxresdefault.jpg",
-      "duracao": "02:56:53"
-    },
-    {
-      "name": "Jovem Pan News",
-      "subtitle": "TEMPO REAL - 03/12/2026",
-      "time": "09:00",
+      "subtitle": "AO VIVO: HORA H - 03/12/2026",
+      "time": "17:55",
       "date": "2026-12-03",
-      "videoId": "V5Khs3wg_3w",
-      "thumb": "https://i.ytimg.com/vi/V5Khs3wg_3w/maxresdefault.jpg",
-      "duracao": "01:47:04"
-    },
-    {
-      "name": "UOL",
-      "subtitle": "UOL News 2ª Edição com Natália Mota, Daniela Lima, Ricardo Kotscho e João Paulo Charleaux",
-      "time": "11:00",
-      "date": "2026-12-03",
-      "videoId": "-fSmaqtaPn0",
-      "thumb": "https://i.ytimg.com/vi/-fSmaqtaPn0/maxresdefault.jpg",
-      "duracao": "02:04:37"
-    },
-    {
-      "name": "Jovem Pan News",
-      "subtitle": "3 EM 1 - 03/12/2026",
-      "time": "11:00",
-      "date": "2026-12-03",
-      "videoId": "GK_Q_QWAseE",
-      "thumb": "https://i.ytimg.com/vi/GK_Q_QWAseE/maxresdefault.jpg",
-      "duracao": "01:57:42"
+      "videoId": "HSFKJajKowg",
+      "thumb": "https://i.ytimg.com/vi/HSFKJajKowg/maxresdefault.jpg",
+      "duracao": "01:48:06"
     },
     {
       "name": "Jovem Pan News",
       "subtitle": "OS PINGOS NOS IS - 03/12/26",
-      "time": "13:00",
+      "time": "18:00",
       "date": "2026-12-03",
       "videoId": "RIl0yr-fuvY",
       "thumb": "https://i.ytimg.com/vi/RIl0yr-fuvY/maxresdefault.jpg",
-      "duracao": "01:48:37"
+      "duracao": "01:34:55"
+    },
+    {
+      "name": "SBT News",
+      "subtitle": "JORNAL DO SBT NEWS | 03/12/2026",
+      "time": "18:30",
+      "date": "2026-12-03",
+      "videoId": "-qcajlvgVjE",
+      "thumb": "https://i.ytimg.com/vi/-qcajlvgVjE/maxresdefault.jpg",
+      "duracao": "02:01:55"
+    },
+    {
+      "name": "CNN Brasil Money",
+      "subtitle": "CAPITAL INSIGHTS COM DANIEL LASSE, SÓCIO-FUNDADOR DA VALUE CAPITAL - 03/12/2026 | CNN MONEY",
+      "time": "19:00",
+      "date": "2026-12-03",
+      "videoId": "p5vBD4YmklE",
+      "thumb": "https://i.ytimg.com/vi/p5vBD4YmklE/maxresdefault.jpg",
+      "duracao": "00:24:18"
+    },
+    {
+      "name": "Band Jornalismo",
+      "subtitle": "[AO VIVO] JORNAL DA BAND - 03/12/2026",
+      "time": "19:19",
+      "date": "2026-12-03",
+      "videoId": "yjNKT8w4Qz8",
+      "thumb": "https://i.ytimg.com/vi/yjNKT8w4Qz8/maxresdefault.jpg",
+      "duracao": "00:29:32"
+    },
+    {
+      "name": "CNN Brasil Money",
+      "subtitle": "CONEXÃO INFRA MARCELO GUIDOTTI, CEO DA ECORODOVIAS - 03/12/26 | CNN MONEY",
+      "time": "19:45",
+      "date": "2026-12-03",
+      "videoId": "E_eclIJOxr0",
+      "thumb": "https://i.ytimg.com/vi/E_eclIJOxr0/maxresdefault.jpg",
+      "duracao": "00:24:16"
     },
     {
       "name": "Jovem Pan News",
       "subtitle": "JORNAL JOVEM PAN - 03/12/26",
-      "time": "15:15",
+      "time": "20:15",
       "date": "2026-12-03",
       "videoId": "ERUtnbemqTc",
       "thumb": "https://i.ytimg.com/vi/ERUtnbemqTc/maxresdefault.jpg",
-      "duracao": "01:43:32"
+      "duracao": "01:32:45"
     },
     {
-      "name": "Jovem Pan News",
-      "subtitle": "TEMPO REAL - 04/12/2026",
-      "time": "09:00",
-      "date": "2026-12-04",
-      "videoId": "-Al9BWwYipw",
-      "thumb": "https://i.ytimg.com/vi/-Al9BWwYipw/maxresdefault.jpg",
-      "duracao": "01:47:04"
+      "name": "CNN Brasil Money",
+      "subtitle": "CNN SÉRIES ORIGINAIS: CIRCUIT BREAKER - EPISÓDIO 4 - 03/12/2026 | CNN MONEY",
+      "time": "20:15",
+      "date": "2026-12-03",
+      "videoId": "lfVt4OYIIw4",
+      "thumb": "https://i.ytimg.com/vi/lfVt4OYIIw4/maxresdefault.jpg",
+      "duracao": "00:24:18"
     },
     {
-      "name": "UOL",
-      "subtitle": "UOL News 2ª Edição com Natália Mota, Daniela Lima, Charleaux, Leonardo Sakamoto e Thaís Bilenky",
-      "time": "11:00",
-      "date": "2026-12-04",
-      "videoId": "ZPVDaLuP7lQ",
-      "thumb": "https://i.ytimg.com/vi/ZPVDaLuP7lQ/maxresdefault.jpg",
-      "duracao": "02:05:00"
+      "name": "SBT News",
+      "subtitle": "NEWS NOITE | 03/12/2026",
+      "time": "20:30",
+      "date": "2026-12-03",
+      "videoId": "oLv2VHvYgWo",
+      "thumb": "https://i.ytimg.com/vi/oLv2VHvYgWo/maxresdefault.jpg",
+      "duracao": "02:27:16"
     },
     {
-      "name": "Jovem Pan News",
-      "subtitle": "3 EM 1 - 04/12/2026",
-      "time": "11:00",
-      "date": "2026-12-04",
-      "videoId": "HBeR7ELOEzQ",
-      "thumb": "https://i.ytimg.com/vi/HBeR7ELOEzQ/maxresdefault.jpg",
-      "duracao": "01:57:42"
+      "name": "Revista Oeste",
+      "subtitle": "ARENA OESTE #78 | ANTONIO CABRERA, EX-MINISTRO DA AGRICULTURA",
+      "time": "20:30",
+      "date": "2026-12-03",
+      "videoId": "W-CsdGDGDTU",
+      "thumb": "https://i.ytimg.com/vi/W-CsdGDGDTU/maxresdefault.jpg",
+      "duracao": "01:30:15"
+    },
+    {
+      "name": "CNN Brasil Money",
+      "subtitle": "AO VIVO: CNN MONEY - 03/12/2026",
+      "time": "20:45",
+      "date": "2026-12-03",
+      "videoId": "h9FUDZWhqCI",
+      "thumb": "https://i.ytimg.com/vi/h9FUDZWhqCI/maxresdefault.jpg",
+      "duracao": "01:15:54"
     },
     {
       "name": "Jovem Pan News",
       "subtitle": "OS PINGOS NOS IS - 04/12/26",
-      "time": "13:00",
+      "time": "18:00",
       "date": "2026-12-04",
       "videoId": "BIfHa2QVsUM",
       "thumb": "https://i.ytimg.com/vi/BIfHa2QVsUM/maxresdefault.jpg",
-      "duracao": "01:48:37"
+      "duracao": "01:34:55"
     },
     {
       "name": "Jovem Pan News",
       "subtitle": "JORNAL JOVEM PAN - 04/12/26",
-      "time": "15:15",
+      "time": "20:15",
       "date": "2026-12-04",
       "videoId": "v0PYKKnrrhQ",
       "thumb": "https://i.ytimg.com/vi/v0PYKKnrrhQ/maxresdefault.jpg",
-      "duracao": "01:43:32"
+      "duracao": "01:32:45"
+    },
+    {
+      "name": "TV Gazeta",
+      "subtitle": "AO VIVO E COM IMAGENS: QUALY | ETAPA DE EL PINAR  | BRADESCO TCR SOUTH AMERICA 2026",
+      "time": "17:00",
+      "date": "2026-12-05",
+      "videoId": "R5nVJ3xt1Vg",
+      "thumb": "https://i.ytimg.com/vi/R5nVJ3xt1Vg/maxresdefault.jpg",
+      "duracao": "00:44:36"
     }
   ]
 }
