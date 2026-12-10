@@ -96,130 +96,13 @@
     ],
   "esporte": [
     {
-      "name": "ge tv",
-      "subtitle": "PALMEIRAS CAMPEÃO BRASILEIRO DE 2023! OS JOGOS QUE MARCARAM O TÍTULO | ge tv",
-      "time": "17:00",
-      "date": "2026-12-08",
-      "videoId": "E6K6Pf1HLlQ",
-      "thumb": "https://i.ytimg.com/vi/E6K6Pf1HLlQ/maxresdefault.jpg",
-      "duracao": "02:00:08"
-    },
-    {
-      "name": "TNT Sports Brasil",
-      "subtitle": "NARRAÇÃO AO VIVO: BARCELONA X MANCHESTER CITY | CHAMPIONS LEAGUE 2026/27",
-      "time": "17:00",
-      "date": "2026-12-08",
-      "videoId": "egrUWGfTEbc",
-      "thumb": "https://i.ytimg.com/vi/egrUWGfTEbc/maxresdefault.jpg",
-      "duracao": "01:34:40"
-    },
-    {
-      "name": "Combate",
-      "subtitle": "AO VIVO! MUNDO DA LUTA #406 - FMS 9 e UFC 335 | Combate.globo",
-      "time": "17:30",
-      "date": "2026-12-08",
-      "videoId": "76yo68EZ2o8",
-      "thumb": "https://i.ytimg.com/vi/76yo68EZ2o8/maxresdefault.jpg",
-      "duracao": "00:46:56"
-    },
-    {
-      "name": "UOL Esporte",
-      "subtitle": "CARTÃO VERMELHO | 8 DE DEZEMBRO",
-      "time": "18:00",
-      "date": "2026-12-08",
-      "videoId": "uEYibEcbWig",
-      "thumb": "https://i.ytimg.com/vi/uEYibEcbWig/maxresdefault.jpg",
-      "duracao": "00:57:15"
-    },
-    {
-      "name": "ge tv",
-      "subtitle": "AO VIVO: GUARULHOS X NORDE VÔLEI | SUPERLIGA MASCULINA DE VÔLEI 2026/27 | ge tv",
-      "time": "18:00",
-      "date": "2026-12-08",
-      "videoId": "xMNFoXZv7pc",
-      "thumb": "https://i.ytimg.com/vi/xMNFoXZv7pc/maxresdefault.jpg",
-      "duracao": "02:06:11"
-    },
-    {
-      "name": "ge tv",
-      "subtitle": "AO VIVO: MACKENZIE X PINHEIROS | SUPERLIGA FEMININA DE VÔLEI 2026/27 | ge tv",
-      "time": "18:15",
-      "date": "2026-12-08",
-      "videoId": "lxwxdaDC88E",
-      "thumb": "https://i.ytimg.com/vi/lxwxdaDC88E/maxresdefault.jpg",
-      "duracao": "02:06:11"
-    },
-    {
-      "name": "ge tv",
-      "subtitle": "AO VIVO: OSASCO X CLUB ALIANZA LIMA | MUNDIAL DE CLUBES FEMININO 2026 | ge tv",
-      "time": "20:00",
-      "date": "2026-12-08",
-      "videoId": "0Dtwafa0Rr4",
-      "thumb": "https://i.ytimg.com/vi/0Dtwafa0Rr4/maxresdefault.jpg",
-      "duracao": "02:04:34"
-    },
-    {
-      "name": "ge tv",
-      "subtitle": "AO VIVO! PALMEIRAS X TOLUCA NO MUNDIAL; MERCADO DA BOLA ESQUENTA! | Denilson show | ge tv",
-      "time": "20:30",
-      "date": "2026-12-08",
-      "videoId": "ZNgAqkjwYes",
-      "thumb": "https://i.ytimg.com/vi/ZNgAqkjwYes/maxresdefault.jpg",
-      "duracao": "01:05:35"
-    },
-    {
-      "name": "ge tv",
-      "subtitle": "PALMEIRAS NA LIBERTADORES 2026! RELEMBRE A TRAJETÓRIA DO TETRA! | ge tv",
-      "time": "22:30",
-      "date": "2026-12-08",
-      "videoId": "nouWm_wF8RM",
-      "thumb": "https://i.ytimg.com/vi/nouWm_wF8RM/maxresdefault.jpg",
-      "duracao": "01:03:00"
-    },
-    {
-      "name": "TNT Sports Brasil",
-      "subtitle": "NARRAÇÃO AO VIVO: ARSENAL X REAL MADRID | CHAMPIONS LEAGUE 2026/27",
-      "time": "17:00",
-      "date": "2026-12-09",
-      "videoId": "8LeeY5FCT2I",
-      "thumb": "https://i.ytimg.com/vi/8LeeY5FCT2I/maxresdefault.jpg",
-      "duracao": "01:56:46"
-    },
-    {
-      "name": "UOL Esporte",
-      "subtitle": "FIM DE PAPO | 10 DE DEZEMBRO",
+      "name": "ESPN Brasil",
+      "subtitle": "PALMEIRAS SE PREPARA PARA DECISÃO NO MUNDIAL | FLAMENGO MAIS 'FRACO' EM 2027? | #EquipeF",
       "time": "18:00",
       "date": "2026-12-10",
-      "videoId": "3w_6eagJew8",
-      "thumb": "https://i.ytimg.com/vi/3w_6eagJew8/maxresdefault.jpg",
-      "duracao": "01:04:40"
-    },
-    {
-      "name": "ge tv",
-      "subtitle": "AO VIVO: MINNESOTA VIKINGS X NEW ENGLAND PATRIOTS | NFL 2026/27 | SEMANA 14 | ge tv",
-      "time": "21:30",
-      "date": "2026-12-10",
-      "videoId": "jc-mlJDj0NE",
-      "thumb": "https://i.ytimg.com/vi/jc-mlJDj0NE/maxresdefault.jpg",
-      "duracao": "03:18:41"
-    },
-    {
-      "name": "SportyNet",
-      "subtitle": "CRUZ AZUL x MONTERREY: AO VIVO, COM IMAGENS E EXCLUSIVO | FINAL (IDA) | CAMPEONATO MEXICANO",
-      "time": "22:30",
-      "date": "2026-12-10",
-      "videoId": "5s3OqLX-tyA",
-      "thumb": "https://i.ytimg.com/vi/5s3OqLX-tyA/maxresdefault.jpg",
-      "duracao": "02:14:31"
-    },
-    {
-      "name": "UOL Esporte",
-      "subtitle": "FIM DE PAPO | 11 DE DEZEMBRO",
-      "time": "18:00",
-      "date": "2026-12-11",
-      "videoId": "LH-HJKp3liM",
-      "thumb": "https://i.ytimg.com/vi/LH-HJKp3liM/maxresdefault.jpg",
-      "duracao": "01:04:40"
+      "videoId": "YzrPnW8TvNY",
+      "thumb": "https://i.ytimg.com/vi/YzrPnW8TvNY/maxresdefault.jpg",
+      "duracao": "01:01:00"
     },
     {
       "name": "Combate",
@@ -267,285 +150,60 @@
       "duracao": "01:06:41"
     },
     {
-      "name": "ge tv",
-      "subtitle": "AO VIVO: NEW YORK GIANTS X SEATTLE SEAHAWKS | NFL 2026/27 | SEMANA 14 | ge tv",
-      "time": "17:00",
+      "name": "TNT Sports Brasil",
+      "subtitle": "AO VIVO: NEW ENGLAND REVOLUTION X CHARLOTTE F.C | FINAL DE CONFERÊNCIA DA MLS COM IMAGENS",
+      "time": "20:25",
+      "date": "2026-12-12",
+      "videoId": "C0SJhMUO4L0",
+      "thumb": "https://i.ytimg.com/vi/C0SJhMUO4L0/maxresdefault.jpg",
+      "duracao": "01:40:41"
+    },
+    {
+      "name": "ESPN Brasil",
+      "subtitle": "PORTO X ESTRELA AMADORA AO VIVO: JOGO DO CAMPEONATO PORTUGUÊS COM IMAGENS E DE GRAÇA | ESPN",
+      "time": "17:30",
       "date": "2026-12-13",
-      "videoId": "sJH2BeEz3G4",
-      "thumb": "https://i.ytimg.com/vi/sJH2BeEz3G4/maxresdefault.jpg",
-      "duracao": "02:20:50"
+      "videoId": "hQbBIXKiaQQ",
+      "thumb": "https://i.ytimg.com/vi/hQbBIXKiaQQ/maxresdefault.jpg",
+      "duracao": "01:00:20"
     }
   ],
   "noticia": [
     {
-      "name": "CNN Brasil Money",
-      "subtitle": "AO VIVO: FECHAMENTO DE MERCADO - 08/12/2026 | CNN MONEY",
-      "time": "17:00",
-      "date": "2026-12-08",
-      "videoId": "mZVnAduPLpA",
-      "thumb": "https://i.ytimg.com/vi/mZVnAduPLpA/maxresdefault.jpg",
-      "duracao": "01:22:20"
-    },
-    {
-      "name": "Revista Oeste",
-      "subtitle": "OESTE SEM FILTRO | 08/12/2026",
-      "time": "17:45",
-      "date": "2026-12-08",
-      "videoId": "51z5KTVXdvM",
-      "thumb": "https://i.ytimg.com/vi/51z5KTVXdvM/maxresdefault.jpg",
-      "duracao": "02:47:55"
-    },
-    {
-      "name": "CNN Brasil",
-      "subtitle": "AO VIVO: HORA H - 08/12/2026",
-      "time": "17:55",
-      "date": "2026-12-08",
-      "videoId": "XEdXQZysnOk",
-      "thumb": "https://i.ytimg.com/vi/XEdXQZysnOk/maxresdefault.jpg",
-      "duracao": "01:48:06"
-    },
-    {
       "name": "Jovem Pan News",
-      "subtitle": "OS PINGOS NOS IS - 08/12/2026",
-      "time": "18:00",
-      "date": "2026-12-08",
-      "videoId": "8kZ_Argd6d0",
-      "thumb": "https://i.ytimg.com/vi/8kZ_Argd6d0/maxresdefault.jpg",
-      "duracao": "01:34:55"
-    },
-    {
-      "name": "GCMAIS",
-      "subtitle": "Cidade Alerta CE | 08/12/26 | Acompanhe as principais notícias do dia!",
-      "time": "18:00",
-      "date": "2026-12-08",
-      "videoId": "XfkAFTxODNI",
-      "thumb": "https://i.ytimg.com/vi/XfkAFTxODNI/maxresdefault.jpg",
-      "duracao": "00:41:28"
-    },
-    {
-      "name": "SBT News",
-      "subtitle": "JORNAL DO SBT NEWS | 08/12/2026",
-      "time": "18:30",
-      "date": "2026-12-08",
-      "videoId": "Jtt-uT8gPko",
-      "thumb": "https://i.ytimg.com/vi/Jtt-uT8gPko/maxresdefault.jpg",
-      "duracao": "02:01:55"
-    },
-    {
-      "name": "Record News",
-      "subtitle": "Esporte Record News - 08/12/2026",
-      "time": "18:40",
-      "date": "2026-12-08",
-      "videoId": "2ehl-Kfcu8Q",
-      "thumb": "https://i.ytimg.com/vi/2ehl-Kfcu8Q/maxresdefault.jpg",
-      "duracao": "00:07:19"
-    },
-    {
-      "name": "Record News",
-      "subtitle": "News 19 Horas - 08/12/2026",
-      "time": "18:55",
-      "date": "2026-12-08",
-      "videoId": "rwrEqSNnBc8",
-      "thumb": "https://i.ytimg.com/vi/rwrEqSNnBc8/maxresdefault.jpg",
-      "duracao": "00:16:06"
-    },
-    {
-      "name": "CNN Brasil Money",
-      "subtitle": "ALTA VOLTAGEM ENTREVISTA MAURICIO TOLMASQUIM, ESPECIALISTA EM PLANEJAMENTO E POLÍTICA ENERGÉTICA",
-      "time": "19:00",
-      "date": "2026-12-08",
-      "videoId": "22C6eFZFJ9U",
-      "thumb": "https://i.ytimg.com/vi/22C6eFZFJ9U/maxresdefault.jpg",
-      "duracao": "00:24:16"
-    },
-    {
-      "name": "GCMAIS",
-      "subtitle": "Jornal da Cidade | 08/12/26 | Acompanhe as principais notícias do dia!",
-      "time": "19:15",
-      "date": "2026-12-08",
-      "videoId": "Mlsp-Xb8U3k",
-      "thumb": "https://i.ytimg.com/vi/Mlsp-Xb8U3k/maxresdefault.jpg",
-      "duracao": "00:41:28"
-    },
-    {
-      "name": "Band Jornalismo",
-      "subtitle": "[AO VIVO] JORNAL DA BAND - 08/12/2026",
-      "time": "19:19",
-      "date": "2026-12-08",
-      "videoId": "y5wUVnqSFrI",
-      "thumb": "https://i.ytimg.com/vi/y5wUVnqSFrI/maxresdefault.jpg",
-      "duracao": "00:30:57"
-    },
-    {
-      "name": "CNN Brasil Money",
-      "subtitle": "AO VIVO: CNN MONEY - 08/12/2026",
-      "time": "19:30",
-      "date": "2026-12-08",
-      "videoId": "C2igDNI0YF4",
-      "thumb": "https://i.ytimg.com/vi/C2igDNI0YF4/maxresdefault.jpg",
-      "duracao": "01:15:54"
-    },
-    {
-      "name": "Record News",
-      "subtitle": "Elas com a Bola - 08/12/2026",
-      "time": "19:40",
-      "date": "2026-12-08",
-      "videoId": "RjiYJyYqZE0",
-      "thumb": "https://i.ytimg.com/vi/RjiYJyYqZE0/maxresdefault.jpg",
-      "duracao": "00:17:12"
-    },
-    {
-      "name": "CNN Brasil",
-      "subtitle": "AO VIVO: CNN PRIME TIME - 08/12/2026",
-      "time": "20:00",
-      "date": "2026-12-08",
-      "videoId": "TVjr35Uf1jE",
-      "thumb": "https://i.ytimg.com/vi/TVjr35Uf1jE/maxresdefault.jpg",
-      "duracao": "00:41:39"
-    },
-    {
-      "name": "Band Jornalismo",
-      "subtitle": "Formação médica além da faculdade | QEM #65",
-      "time": "20:00",
-      "date": "2026-12-08",
-      "videoId": "h9RBKLsE_FQ",
-      "thumb": "https://i.ytimg.com/vi/h9RBKLsE_FQ/maxresdefault.jpg",
-      "duracao": "00:30:57"
-    },
-    {
-      "name": "Jovem Pan News",
-      "subtitle": "JORNAL JOVEM PAN - 08/12/2026",
-      "time": "20:15",
-      "date": "2026-12-08",
-      "videoId": "gwkWGSDo_E4",
-      "thumb": "https://i.ytimg.com/vi/gwkWGSDo_E4/maxresdefault.jpg",
-      "duracao": "01:34:55"
-    },
-    {
-      "name": "SBT News",
-      "subtitle": "NEWS NOITE | 08/12/2026",
-      "time": "20:30",
-      "date": "2026-12-08",
-      "videoId": "cpdMAPJxX4U",
-      "thumb": "https://i.ytimg.com/vi/cpdMAPJxX4U/maxresdefault.jpg",
-      "duracao": "02:28:53"
-    },
-    {
-      "name": "Record News",
-      "subtitle": "Jornal da Record News - 08/12/2026",
-      "time": "20:55",
-      "date": "2026-12-08",
-      "videoId": "AR42iNd_wCk",
-      "thumb": "https://i.ytimg.com/vi/AR42iNd_wCk/maxresdefault.jpg",
-      "duracao": "00:09:49"
-    },
-    {
-      "name": "CNN Brasil",
-      "subtitle": "AO VIVO: WW - 08/12/2026",
-      "time": "22:00",
-      "date": "2026-12-08",
-      "videoId": "96SCAGWAER4",
-      "thumb": "https://i.ytimg.com/vi/96SCAGWAER4/maxresdefault.jpg",
-      "duracao": "00:51:39"
-    },
-    {
-      "name": "Record News",
-      "subtitle": "News das 10 - 08/12/2026",
-      "time": "22:05",
-      "date": "2026-12-08",
-      "videoId": "OsBI53VwshI",
-      "thumb": "https://i.ytimg.com/vi/OsBI53VwshI/maxresdefault.jpg",
-      "duracao": "00:13:42"
-    },
-    {
-      "name": "Band Jornalismo",
-      "subtitle": "[AO VIVO] BAND NOTÍCIAS - 08/12/2026",
-      "time": "22:19",
-      "date": "2026-12-08",
-      "videoId": "2hZW5YZNFsE",
-      "thumb": "https://i.ytimg.com/vi/2hZW5YZNFsE/maxresdefault.jpg",
-      "duracao": "00:11:31"
-    },
-    {
-      "name": "Revista Oeste",
-      "subtitle": "OESTE SEM FILTRO | 09/12/2026",
-      "time": "17:45",
-      "date": "2026-12-09",
-      "videoId": "vjnOVTc_klI",
-      "thumb": "https://i.ytimg.com/vi/vjnOVTc_klI/maxresdefault.jpg",
-      "duracao": "02:47:55"
-    },
-    {
-      "name": "Jovem Pan News",
-      "subtitle": "OS PINGOS NOS IS - 09/12/2026",
-      "time": "18:00",
-      "date": "2026-12-09",
-      "videoId": "HjYxREHnP7A",
-      "thumb": "https://i.ytimg.com/vi/HjYxREHnP7A/maxresdefault.jpg",
-      "duracao": "01:34:55"
-    },
-    {
-      "name": "SBT News",
-      "subtitle": "JORNAL DO SBT NEWS | 09/12/2026",
-      "time": "18:30",
-      "date": "2026-12-09",
-      "videoId": "CHrKChHM7gs",
-      "thumb": "https://i.ytimg.com/vi/CHrKChHM7gs/maxresdefault.jpg",
-      "duracao": "02:01:55"
-    },
-    {
-      "name": "Band Jornalismo",
-      "subtitle": "[AO VIVO] JORNAL DA BAND - 09/12/2026",
-      "time": "19:19",
-      "date": "2026-12-09",
-      "videoId": "o1iwoYj0ap4",
-      "thumb": "https://i.ytimg.com/vi/o1iwoYj0ap4/maxresdefault.jpg",
-      "duracao": "00:30:57"
-    },
-    {
-      "name": "CNN Brasil Money",
-      "subtitle": "MAPA DA MINA COM GUILLAUME LÉGARÉ, CHEFE PARA A AMÉRICA DO SUL DO TMX GROUP - 09/12/26 | CNN MONEY",
-      "time": "19:45",
-      "date": "2026-12-09",
-      "videoId": "IkAM1oafhgw",
-      "thumb": "https://i.ytimg.com/vi/IkAM1oafhgw/maxresdefault.jpg",
-      "duracao": "00:24:31"
-    },
-    {
-      "name": "Jovem Pan News",
-      "subtitle": "JORNAL JOVEM PAN - 09/12/2026",
-      "time": "20:15",
-      "date": "2026-12-09",
-      "videoId": "5RJYvD-wagc",
-      "thumb": "https://i.ytimg.com/vi/5RJYvD-wagc/maxresdefault.jpg",
-      "duracao": "01:34:55"
-    },
-    {
-      "name": "CNN Brasil Money",
-      "subtitle": "AO VIVO: CNN MONEY - 09/12/2026",
-      "time": "20:15",
-      "date": "2026-12-09",
-      "videoId": "M-bReZIJ-Co",
-      "thumb": "https://i.ytimg.com/vi/M-bReZIJ-Co/maxresdefault.jpg",
-      "duracao": "01:15:54"
-    },
-    {
-      "name": "SBT News",
-      "subtitle": "NEWS NOITE | 09/12/2026",
-      "time": "20:30",
-      "date": "2026-12-09",
-      "videoId": "WTd55J94AsQ",
-      "thumb": "https://i.ytimg.com/vi/WTd55J94AsQ/maxresdefault.jpg",
-      "duracao": "02:28:53"
-    },
-    {
-      "name": "Jovem Pan News",
-      "subtitle": "OS PINGOS NOS IS - 10/12/2026",
+      "subtitle": "SENADO APROVA NOVO AJUSTE / DESCANSO EXTRA NÃO SERÁ REMUNERADO | OS PINGOS NOS IS - 10/12/2026",
       "time": "18:00",
       "date": "2026-12-10",
       "videoId": "qhwjk5K4_4k",
       "thumb": "https://i.ytimg.com/vi/qhwjk5K4_4k/maxresdefault.jpg",
-      "duracao": "01:34:55"
+      "duracao": "02:01:56"
+    },
+    {
+      "name": "GCMAIS",
+      "subtitle": "Cidade Alerta CE | 10/12/26 | Acompanhe as principais notícias do dia!",
+      "time": "18:00",
+      "date": "2026-12-10",
+      "videoId": "5FYYBXL83YA",
+      "thumb": "https://i.ytimg.com/vi/5FYYBXL83YA/maxresdefault.jpg",
+      "duracao": "00:41:28"
+    },
+    {
+      "name": "Record News",
+      "subtitle": "Elas com a Bola - 10/12/2026",
+      "time": "18:10",
+      "date": "2026-12-10",
+      "videoId": "clV2Le9RITI",
+      "thumb": "https://i.ytimg.com/vi/clV2Le9RITI/maxresdefault.jpg",
+      "duracao": "00:17:12"
+    },
+    {
+      "name": "SBT News",
+      "subtitle": "JORNAL DO SBT NEWS | 10/12/2026",
+      "time": "18:30",
+      "date": "2026-12-10",
+      "videoId": "mJN7bDFO3O0",
+      "thumb": "https://i.ytimg.com/vi/mJN7bDFO3O0/maxresdefault.jpg",
+      "duracao": "02:01:55"
     },
     {
       "name": "Record News",
@@ -557,13 +215,166 @@
       "duracao": "00:20:13"
     },
     {
+      "name": "Inteligência Ltda",
+      "subtitle": "IGORFINA E DOUGLAS VEGAS - Inteligência Ltda. Podcast #1997",
+      "time": "19:00",
+      "date": "2026-12-10",
+      "videoId": "dCT84ziftcE",
+      "thumb": "https://i.ytimg.com/vi/dCT84ziftcE/maxresdefault.jpg",
+      "duracao": "01:27:47"
+    },
+    {
+      "name": "CNN Brasil Money",
+      "subtitle": "CAPITAL INSIGHTS COM JEFERSON BITTENCOURT, HEAD DE MACROECONOMIA DO ASA - 10/12/2026 | CNN MONEY",
+      "time": "19:00",
+      "date": "2026-12-10",
+      "videoId": "7kPMDoXAgr4",
+      "thumb": "https://i.ytimg.com/vi/7kPMDoXAgr4/maxresdefault.jpg",
+      "duracao": "00:41:34"
+    },
+    {
+      "name": "GCMAIS",
+      "subtitle": "Jornal da Cidade | 10/12/26 | Acompanhe as principais notícias do dia!",
+      "time": "19:15",
+      "date": "2026-12-10",
+      "videoId": "RpCeBXMMC1o",
+      "thumb": "https://i.ytimg.com/vi/RpCeBXMMC1o/maxresdefault.jpg",
+      "duracao": "00:41:28"
+    },
+    {
+      "name": "Band Jornalismo",
+      "subtitle": "[AO VIVO] JORNAL DA BAND - 10/12/2026",
+      "time": "19:19",
+      "date": "2026-12-10",
+      "videoId": "kNgMdny6x2g",
+      "thumb": "https://i.ytimg.com/vi/kNgMdny6x2g/maxresdefault.jpg",
+      "duracao": "00:30:57"
+    },
+    {
+      "name": "CNN Brasil Money",
+      "subtitle": "AO VIVO: CNN TALKS  — SEGURANÇA PÚBLICA",
+      "time": "19:30",
+      "date": "2026-12-10",
+      "videoId": "4KQq8DchNdM",
+      "thumb": "https://i.ytimg.com/vi/4KQq8DchNdM/maxresdefault.jpg",
+      "duracao": "00:24:30"
+    },
+    {
+      "name": "Jornal da Record",
+      "subtitle": "Jornal da Record 10/12/2026",
+      "time": "19:45",
+      "date": "2026-12-10",
+      "videoId": "HXrA7VRJETY",
+      "thumb": "https://i.ytimg.com/vi/HXrA7VRJETY/maxresdefault.jpg",
+      "duracao": "01:06:16"
+    },
+    {
+      "name": "CNN Brasil Money",
+      "subtitle": "CONEXÃO INFRA COM FULVIUS TOMELIN, CEO DA ULTRACARGO - 10/12/26 | CNN MONEY",
+      "time": "19:45",
+      "date": "2026-12-10",
+      "videoId": "j8213ZpAdqk",
+      "thumb": "https://i.ytimg.com/vi/j8213ZpAdqk/maxresdefault.jpg",
+      "duracao": "00:24:31"
+    },
+    {
+      "name": "CNN Brasil",
+      "subtitle": "AO VIVO: CNN PRIME TIME - 10/12/2026",
+      "time": "20:00",
+      "date": "2026-12-10",
+      "videoId": "Pe8sX-aULNk",
+      "thumb": "https://i.ytimg.com/vi/Pe8sX-aULNk/maxresdefault.jpg",
+      "duracao": "00:41:39"
+    },
+    {
       "name": "Jovem Pan News",
       "subtitle": "JORNAL JOVEM PAN - 10/12/2026",
       "time": "20:15",
       "date": "2026-12-10",
       "videoId": "d-bLYINY5g0",
       "thumb": "https://i.ytimg.com/vi/d-bLYINY5g0/maxresdefault.jpg",
-      "duracao": "01:34:55"
+      "duracao": "02:11:11"
+    },
+    {
+      "name": "CNN Brasil Money",
+      "subtitle": "CNN SÉRIES ORIGINAIS: CIRCUIT BREAKER - EPISÓDIO 5 - 10/12/2026 | CNN MONEY",
+      "time": "20:15",
+      "date": "2026-12-10",
+      "videoId": "15_jGT-RI90",
+      "thumb": "https://i.ytimg.com/vi/15_jGT-RI90/maxresdefault.jpg",
+      "duracao": "00:24:30"
+    },
+    {
+      "name": "SBT News",
+      "subtitle": "NEWS NOITE | 10/12/2026",
+      "time": "20:30",
+      "date": "2026-12-10",
+      "videoId": "JGVkP6bwS1I",
+      "thumb": "https://i.ytimg.com/vi/JGVkP6bwS1I/maxresdefault.jpg",
+      "duracao": "02:28:33"
+    },
+    {
+      "name": "Revista Oeste",
+      "subtitle": "ARENA OESTE #79 | RICARDO NUNES, PREFEITO DE SÃO PAULO",
+      "time": "20:30",
+      "date": "2026-12-10",
+      "videoId": "wbGQ8jXKHR0",
+      "thumb": "https://i.ytimg.com/vi/wbGQ8jXKHR0/maxresdefault.jpg",
+      "duracao": "01:30:55"
+    },
+    {
+      "name": "CNN Brasil Money",
+      "subtitle": "AO VIVO: CNN MONEY - 10/12/2026",
+      "time": "20:45",
+      "date": "2026-12-10",
+      "videoId": "mwZfu1yeoCc",
+      "thumb": "https://i.ytimg.com/vi/mwZfu1yeoCc/maxresdefault.jpg",
+      "duracao": "01:15:54"
+    },
+    {
+      "name": "Record News",
+      "subtitle": "Jornal da Record News - 10/12/2026",
+      "time": "20:55",
+      "date": "2026-12-10",
+      "videoId": "ZHGCDd4mcYo",
+      "thumb": "https://i.ytimg.com/vi/ZHGCDd4mcYo/maxresdefault.jpg",
+      "duracao": "00:09:35"
+    },
+    {
+      "name": "CNN Brasil",
+      "subtitle": "AO VIVO: WW - 10/12/2026",
+      "time": "22:00",
+      "date": "2026-12-10",
+      "videoId": "0mHyaPG3ayY",
+      "thumb": "https://i.ytimg.com/vi/0mHyaPG3ayY/maxresdefault.jpg",
+      "duracao": "00:52:06"
+    },
+    {
+      "name": "Band Jornalismo",
+      "subtitle": "[AO VIVO] BAND NOTÍCIAS - 10/12/2026",
+      "time": "22:19",
+      "date": "2026-12-10",
+      "videoId": "ceu5wVKwJXg",
+      "thumb": "https://i.ytimg.com/vi/ceu5wVKwJXg/maxresdefault.jpg",
+      "duracao": "00:11:31"
+    },
+    {
+      "name": "CNN Brasil Money",
+      "subtitle": "AO VIVO: FECHAMENTO DE MERCADO - 11/12/2026 | CNN MONEY",
+      "time": "17:00",
+      "date": "2026-12-11",
+      "videoId": "bYo9QHK5fo8",
+      "thumb": "https://i.ytimg.com/vi/bYo9QHK5fo8/maxresdefault.jpg",
+      "duracao": "01:22:20"
+    },
+    {
+      "name": "Revista Oeste",
+      "subtitle": "OESTE SEM FILTRO | 11/12/2026",
+      "time": "17:45",
+      "date": "2026-12-11",
+      "videoId": "3Z9X8w9DyMA",
+      "thumb": "https://i.ytimg.com/vi/3Z9X8w9DyMA/maxresdefault.jpg",
+      "duracao": "02:47:55"
     },
     {
       "name": "Jovem Pan News",
@@ -572,7 +383,34 @@
       "date": "2026-12-11",
       "videoId": "1bCRUUbiw-I",
       "thumb": "https://i.ytimg.com/vi/1bCRUUbiw-I/maxresdefault.jpg",
-      "duracao": "01:34:55"
+      "duracao": "01:39:52"
+    },
+    {
+      "name": "SBT News",
+      "subtitle": "JORNAL DO SBT NEWS | 11/12/2026",
+      "time": "18:30",
+      "date": "2026-12-11",
+      "videoId": "rtC-p5XtSmA",
+      "thumb": "https://i.ytimg.com/vi/rtC-p5XtSmA/maxresdefault.jpg",
+      "duracao": "02:01:55"
+    },
+    {
+      "name": "Band Jornalismo",
+      "subtitle": "[AO VIVO] JORNAL DA BAND - 11/12/2026",
+      "time": "19:19",
+      "date": "2026-12-11",
+      "videoId": "ctmG_bv_dAQ",
+      "thumb": "https://i.ytimg.com/vi/ctmG_bv_dAQ/maxresdefault.jpg",
+      "duracao": "00:30:57"
+    },
+    {
+      "name": "CNN Brasil Money",
+      "subtitle": "CAFÉ COM INVESTIDOR - 11/12/2026 | CNN MONEY",
+      "time": "19:45",
+      "date": "2026-12-11",
+      "videoId": "TM3FVBaRKXw",
+      "thumb": "https://i.ytimg.com/vi/TM3FVBaRKXw/maxresdefault.jpg",
+      "duracao": "00:24:30"
     },
     {
       "name": "Jovem Pan News",
@@ -581,7 +419,61 @@
       "date": "2026-12-11",
       "videoId": "GJdbmRb0JpM",
       "thumb": "https://i.ytimg.com/vi/GJdbmRb0JpM/maxresdefault.jpg",
-      "duracao": "01:34:55"
+      "duracao": "02:11:11"
+    },
+    {
+      "name": "CNN Brasil Money",
+      "subtitle": "AO VIVO: CNN MONEY - 11/12/2026",
+      "time": "20:15",
+      "date": "2026-12-11",
+      "videoId": "UZ358g3f8_A",
+      "thumb": "https://i.ytimg.com/vi/UZ358g3f8_A/maxresdefault.jpg",
+      "duracao": "01:15:54"
+    },
+    {
+      "name": "SBT News",
+      "subtitle": "NEWS NOITE | 11/12/2026",
+      "time": "20:30",
+      "date": "2026-12-11",
+      "videoId": "45sQ0SNdUQ0",
+      "thumb": "https://i.ytimg.com/vi/45sQ0SNdUQ0/maxresdefault.jpg",
+      "duracao": "02:28:33"
+    },
+    {
+      "name": "Band Jornalismo",
+      "subtitle": "[AO VIVO] BAND NOTÍCIAS - 11/12/2026",
+      "time": "22:19",
+      "date": "2026-12-11",
+      "videoId": "o3nmfJyziJM",
+      "thumb": "https://i.ytimg.com/vi/o3nmfJyziJM/maxresdefault.jpg",
+      "duracao": "00:11:31"
+    },
+    {
+      "name": "SBT News",
+      "subtitle": "JORNAL DO SBT NEWS | 12/12/2026",
+      "time": "19:00",
+      "date": "2026-12-12",
+      "videoId": "sT-P3aAahvY",
+      "thumb": "https://i.ytimg.com/vi/sT-P3aAahvY/maxresdefault.jpg",
+      "duracao": "02:01:55"
+    },
+    {
+      "name": "Revista Oeste",
+      "subtitle": "OUTRA COISA, com GUILHERME FIUZA - 12/12/2026",
+      "time": "20:00",
+      "date": "2026-12-12",
+      "videoId": "UZghiae4Mb0",
+      "thumb": "https://i.ytimg.com/vi/UZghiae4Mb0/maxresdefault.jpg",
+      "duracao": "01:36:25"
+    },
+    {
+      "name": "SBT News",
+      "subtitle": "SBT NEWS AO VIVO | 12/12/2026",
+      "time": "21:00",
+      "date": "2026-12-12",
+      "videoId": "XVfaME2maHs",
+      "thumb": "https://i.ytimg.com/vi/XVfaME2maHs/maxresdefault.jpg",
+      "duracao": "02:09:50"
     }
   ]
 }
