@@ -96,96 +96,6 @@
     ],
   "esporte": [
     {
-      "name": "Time Brasil TV",
-      "subtitle": "AO VIVO: SUL-CENTRO AMERICANO DE HANDEBOL FEMININO | CHILE X URUGUAI",
-      "time": "17:00",
-      "date": "2026-12-12",
-      "videoId": "s51opr7Ihus",
-      "thumb": "https://i.ytimg.com/vi/s51opr7Ihus/maxresdefault.jpg",
-      "duracao": "01:52:56"
-    },
-    {
-      "name": "UFC Brasil",
-      "subtitle": "Pré-Show | UFC 335: Oliveira x Lopes",
-      "time": "18:00",
-      "date": "2026-12-12",
-      "videoId": "ZBN61ILezSc",
-      "thumb": "https://i.ytimg.com/vi/ZBN61ILezSc/maxresdefault.jpg",
-      "duracao": "00:29:30"
-    },
-    {
-      "name": "CNN Esportes",
-      "subtitle": "AO VIVO: Entrevista com Edgard Montemor, executivo de futebol do Novorizontino | ESPORTES S/A",
-      "time": "18:00",
-      "date": "2026-12-12",
-      "videoId": "HDduLw4i5ZI",
-      "thumb": "https://i.ytimg.com/vi/HDduLw4i5ZI/maxresdefault.jpg",
-      "duracao": "00:40:08"
-    },
-    {
-      "name": "LNFTV",
-      "subtitle": "JOGO AO VIVO E COM IMAGENS | LNF CRESOL 2026 | JOINVILLE X MAGNUS | FINAL - VOLTA",
-      "time": "18:30",
-      "date": "2026-12-12",
-      "videoId": "ZwzqE3eDYrQ",
-      "thumb": "https://i.ytimg.com/vi/ZwzqE3eDYrQ/maxresdefault.jpg",
-      "duracao": "02:06:07"
-    },
-    {
-      "name": "Time Brasil TV",
-      "subtitle": "AO VIVO: BRASIL X ARGENTINA - SUL-CENTRO AMERICANO DE HANDEBOL FEMININO 2026 | COM DUDA AMORIM",
-      "time": "19:30",
-      "date": "2026-12-12",
-      "videoId": "X5XxckDwKgA",
-      "thumb": "https://i.ytimg.com/vi/X5XxckDwKgA/maxresdefault.jpg",
-      "duracao": "02:19:51"
-    },
-    {
-      "name": "ge tv",
-      "subtitle": "AO VIVO: OSASCO X VAKIFBANK SK | VÔLEI | MUNDIAL DE CLUBES FEMININO 2026 | ge tv",
-      "time": "19:40",
-      "date": "2026-12-12",
-      "videoId": "tVGZ4VImoKs",
-      "thumb": "https://i.ytimg.com/vi/tVGZ4VImoKs/maxresdefault.jpg",
-      "duracao": "00:53:58"
-    },
-    {
-      "name": "ge tv",
-      "subtitle": "AO VIVO: BRASIL X ARGENTINA | SUL-CENTRO AMERICANO DE HANDEBOL | PARCERIA TIME BRASIL TV | ge tv",
-      "time": "20:00",
-      "date": "2026-12-12",
-      "videoId": "F_jNKbT3ItY",
-      "thumb": "https://i.ytimg.com/vi/F_jNKbT3ItY/maxresdefault.jpg",
-      "duracao": "01:45:35"
-    },
-    {
-      "name": "Combate",
-      "subtitle": "AO VIVO! JUNGLE FIGHT 158 | QUATRO PRIMEIRAS LUTAS | Combate.globo",
-      "time": "20:00",
-      "date": "2026-12-12",
-      "videoId": "fT8LIVZkpAo",
-      "thumb": "https://i.ytimg.com/vi/fT8LIVZkpAo/maxresdefault.jpg",
-      "duracao": "01:24:41"
-    },
-    {
-      "name": "TNT Sports Brasil",
-      "subtitle": "AO VIVO: NEW ENGLAND REVOLUTION X CHARLOTTE F.C | FINAL DE CONFERÊNCIA DA MLS COM IMAGENS",
-      "time": "20:25",
-      "date": "2026-12-12",
-      "videoId": "C0SJhMUO4L0",
-      "thumb": "https://i.ytimg.com/vi/C0SJhMUO4L0/maxresdefault.jpg",
-      "duracao": "02:07:00"
-    },
-    {
-      "name": "NBA Brasil",
-      "subtitle": "Warriors x Cavaliers, Magic x 76ers, Wolves e mais jogos no CrunchTime I NBA AO VIVO COM IMAGENS",
-      "time": "21:30",
-      "date": "2026-12-12",
-      "videoId": "HNGtSGtIF0E",
-      "thumb": "https://i.ytimg.com/vi/HNGtSGtIF0E/maxresdefault.jpg",
-      "duracao": "03:00:25"
-    },
-    {
       "name": "ge tv",
       "subtitle": "AO VIVO: NEW YORK GIANTS X SEATTLE SEAHAWKS | NFL 2026/27 | SEMANA 14 | ge tv",
       "time": "17:00",
@@ -204,6 +114,24 @@
       "duracao": "01:01:40"
     },
     {
+      "name": "Jovem Pan Esportes",
+      "subtitle": "A ELIMINAÇÃO DO PALMEIRAS PARA O MAMELODI NO MUNDIAL FOI UM VEXAME? | JOVEM PAN FUTEBOL CLUBE",
+      "time": "18:00",
+      "date": "2026-12-13",
+      "videoId": "oVza5TdHgB8",
+      "thumb": "https://i.ytimg.com/vi/oVza5TdHgB8/maxresdefault.jpg",
+      "duracao": "01:28:48"
+    },
+    {
+      "name": "ge tv",
+      "subtitle": "AO VIVO: ECZACIBASI X VAFIBANK | FINAL | MUNDIAL DE CLUBES DE VÔLEI FEMININO 2026 | ge tv",
+      "time": "20:00",
+      "date": "2026-12-13",
+      "videoId": "ON93Q5OmBSY",
+      "thumb": "https://i.ytimg.com/vi/ON93Q5OmBSY/maxresdefault.jpg",
+      "duracao": "02:05:14"
+    },
+    {
       "name": "CNN Esportes",
       "subtitle": "AO VIVO: Entrevista com Sávio, ex-jogador do Flamengo e Real Madrid | ESPORTES S/A",
       "time": "21:15",
@@ -211,6 +139,15 @@
       "videoId": "tpK7Z9d9oJI",
       "thumb": "https://i.ytimg.com/vi/tpK7Z9d9oJI/maxresdefault.jpg",
       "duracao": "00:40:27"
+    },
+    {
+      "name": "ge tv",
+      "subtitle": "AO VIVO: RICARDINHO E CAROL GATTAZ NO LEVANTOU, CORTOU! | VÔLEI | ge tv",
+      "time": "17:00",
+      "date": "2026-12-14",
+      "videoId": "_G-LSdVYhB4",
+      "thumb": "https://i.ytimg.com/vi/_G-LSdVYhB4/maxresdefault.jpg",
+      "duracao": "01:00:59"
     },
     {
       "name": "UOL Esporte",
@@ -256,6 +193,15 @@
       "videoId": "_dTf3OO4AiA",
       "thumb": "https://i.ytimg.com/vi/_dTf3OO4AiA/maxresdefault.jpg",
       "duracao": "02:06:55"
+    },
+    {
+      "name": "Combate",
+      "subtitle": "AO VIVO! MUNDO DA LUTA #407 COM PEDRO RIZZO E VINICIUS MAMUTE | Combate.globo",
+      "time": "17:30",
+      "date": "2026-12-15",
+      "videoId": "DwmyhqdO5kc",
+      "thumb": "https://i.ytimg.com/vi/DwmyhqdO5kc/maxresdefault.jpg",
+      "duracao": "00:37:35"
     },
     {
       "name": "ESPN Brasil",
@@ -312,6 +258,15 @@
       "duracao": "02:06:05"
     },
     {
+      "name": "Combate",
+      "subtitle": "AO VIVO! JUNGLE FIGHT 159 | QUATRO PRIMEIRAS LUTAS | Combate.globo",
+      "time": "20:00",
+      "date": "2026-12-19",
+      "videoId": "arhqO6NLQyQ",
+      "thumb": "https://i.ytimg.com/vi/arhqO6NLQyQ/maxresdefault.jpg",
+      "duracao": "01:15:05"
+    },
+    {
       "name": "NBA Brasil",
       "subtitle": "Bulls x Mavericks, Blazers x Hornets e Magic x Hawks no CrunchTime I NBA AO VIVO COM IMAGENS",
       "time": "21:00",
@@ -345,7 +300,7 @@
       "date": "2026-12-20",
       "videoId": "Z62hAvslqZU",
       "thumb": "https://i.ytimg.com/vi/Z62hAvslqZU/maxresdefault.jpg",
-      "duracao": "03:00:25"
+      "duracao": "03:07:00"
     },
     {
       "name": "ge tv",
@@ -372,127 +327,10 @@
       "date": "2026-12-31",
       "videoId": "2E59LPoiIWE",
       "thumb": "https://i.ytimg.com/vi/2E59LPoiIWE/maxresdefault.jpg",
-      "duracao": "02:35:16"
+      "duracao": "02:55:15"
     }
   ],
   "noticia": [
-    {
-      "name": "CNN Brasil",
-      "subtitle": "AO VIVO: É NEGÓCIO, COM LUIS FELIPE MONTEIRO, CEO DA UNICO LATAM - 12/12/2026",
-      "time": "17:15",
-      "date": "2026-12-12",
-      "videoId": "ySwSwhNgjB4",
-      "thumb": "https://i.ytimg.com/vi/ySwSwhNgjB4/maxresdefault.jpg",
-      "duracao": "00:24:53"
-    },
-    {
-      "name": "CNN Brasil",
-      "subtitle": "AO VIVO: CNN AGORA NOITE - 12/12/2026",
-      "time": "18:45",
-      "date": "2026-12-12",
-      "videoId": "ewRb1V1dXmU",
-      "thumb": "https://i.ytimg.com/vi/ewRb1V1dXmU/maxresdefault.jpg",
-      "duracao": "00:41:33"
-    },
-    {
-      "name": "SBT News",
-      "subtitle": "JORNAL DO SBT NEWS | 12/12/2026",
-      "time": "19:00",
-      "date": "2026-12-12",
-      "videoId": "5HufIOh7TZw",
-      "thumb": "https://i.ytimg.com/vi/5HufIOh7TZw/maxresdefault.jpg",
-      "duracao": "02:09:50"
-    },
-    {
-      "name": "Jovem Pan News",
-      "subtitle": "JORNAL JOVEM PAN - 12/12/2026",
-      "time": "19:00",
-      "date": "2026-12-12",
-      "videoId": "ExNnyFHMaOw",
-      "thumb": "https://i.ytimg.com/vi/ExNnyFHMaOw/maxresdefault.jpg",
-      "duracao": "02:11:11"
-    },
-    {
-      "name": "Band Jornalismo",
-      "subtitle": "[AO VIVO] JORNAL DA BAND - 12/12/2026",
-      "time": "19:19",
-      "date": "2026-12-12",
-      "videoId": "5xmLzsc_VGI",
-      "thumb": "https://i.ytimg.com/vi/5xmLzsc_VGI/maxresdefault.jpg",
-      "duracao": "00:30:57"
-    },
-    {
-      "name": "CNN Brasil",
-      "subtitle": "AO VIVO: CNN SINAIS VITAIS - DR. KALIL ENTREVISTA: POSTURA | 12/12/2026",
-      "time": "19:30",
-      "date": "2026-12-12",
-      "videoId": "ELJY5yDcViY",
-      "thumb": "https://i.ytimg.com/vi/ELJY5yDcViY/maxresdefault.jpg",
-      "duracao": "00:26:43"
-    },
-    {
-      "name": "Revista Oeste",
-      "subtitle": "OUTRA COISA, com GUILHERME FIUZA - 12/12/2026",
-      "time": "20:00",
-      "date": "2026-12-12",
-      "videoId": "UZghiae4Mb0",
-      "thumb": "https://i.ytimg.com/vi/UZghiae4Mb0/maxresdefault.jpg",
-      "duracao": "01:36:25"
-    },
-    {
-      "name": "CNN Brasil",
-      "subtitle": "AO VIVO: O GRANDE DEBATE - Edição Fim de Semana - 12/12/2026",
-      "time": "21:00",
-      "date": "2026-12-12",
-      "videoId": "sz1nWGKcfMY",
-      "thumb": "https://i.ytimg.com/vi/sz1nWGKcfMY/maxresdefault.jpg",
-      "duracao": "00:22:02"
-    },
-    {
-      "name": "CNN Brasil",
-      "subtitle": "AO VIVO: CNN PRIME TIME - Edição de sábado - 12/12/2026",
-      "time": "21:00",
-      "date": "2026-12-12",
-      "videoId": "HqrhOR5aeRQ",
-      "thumb": "https://i.ytimg.com/vi/HqrhOR5aeRQ/maxresdefault.jpg",
-      "duracao": "00:39:19"
-    },
-    {
-      "name": "SBT News",
-      "subtitle": "SBT NEWS AO VIVO",
-      "time": "21:00",
-      "date": "2026-12-12",
-      "videoId": "2Ky9AdnW3qo",
-      "thumb": "https://i.ytimg.com/vi/2Ky9AdnW3qo/maxresdefault.jpg",
-      "duracao": "02:11:55"
-    },
-    {
-      "name": "CNN Brasil",
-      "subtitle": "AO VIVO: Sicília: Uma viagem pela história e gastronomia italiana | CNN VIAGEM & GASTRONOMIA",
-      "time": "22:00",
-      "date": "2026-12-12",
-      "videoId": "AxzCXNdPInc",
-      "thumb": "https://i.ytimg.com/vi/AxzCXNdPInc/maxresdefault.jpg",
-      "duracao": "00:39:19"
-    },
-    {
-      "name": "Band Jornalismo",
-      "subtitle": "[AO VIVO]  DOCUMENTO BAND: A ESPADA DE PICASSO - 12/12/2026",
-      "time": "22:28",
-      "date": "2026-12-12",
-      "videoId": "ePa0hCbKKkU",
-      "thumb": "https://i.ytimg.com/vi/ePa0hCbKKkU/maxresdefault.jpg",
-      "duracao": "00:09:47"
-    },
-    {
-      "name": "Revista Oeste",
-      "subtitle": "OESTE CULTURA: DUNA, FRANK HERBERT E A MITOLOGIA DO MESSIAS - (12/12/26)",
-      "time": "22:30",
-      "date": "2026-12-12",
-      "videoId": "wKlAjpJbMU4",
-      "thumb": "https://i.ytimg.com/vi/wKlAjpJbMU4/maxresdefault.jpg",
-      "duracao": "01:34:10"
-    },
     {
       "name": "CNN Brasil",
       "subtitle": "AO VIVO: FORA DA ORDEM - 13/12/2026",
@@ -501,6 +339,15 @@
       "videoId": "-sDpTxJUEEc",
       "thumb": "https://i.ytimg.com/vi/-sDpTxJUEEc/maxresdefault.jpg",
       "duracao": "00:24:53"
+    },
+    {
+      "name": "Jovem Pan News",
+      "subtitle": "JOVEM PAN FUTEBOL CLUBE - 13/12/26",
+      "time": "18:00",
+      "date": "2026-12-13",
+      "videoId": "U9ae2EuUXo0",
+      "thumb": "https://i.ytimg.com/vi/U9ae2EuUXo0/maxresdefault.jpg",
+      "duracao": "01:33:55"
     },
     {
       "name": "CNN Brasil",
@@ -518,7 +365,7 @@
       "date": "2026-12-13",
       "videoId": "RLTKenrW9FY",
       "thumb": "https://i.ytimg.com/vi/RLTKenrW9FY/maxresdefault.jpg",
-      "duracao": "01:53:05"
+      "duracao": "02:00:03"
     },
     {
       "name": "CNN Brasil",
@@ -527,7 +374,25 @@
       "date": "2026-12-13",
       "videoId": "Cs8djkK5g1w",
       "thumb": "https://i.ytimg.com/vi/Cs8djkK5g1w/maxresdefault.jpg",
-      "duracao": "00:39:19"
+      "duracao": "01:39:11"
+    },
+    {
+      "name": "Jovem Pan News",
+      "subtitle": "FAST NEWS - 3° EDIÇÃO - 13/12/26",
+      "time": "19:30",
+      "date": "2026-12-13",
+      "videoId": "2sA6inltsd0",
+      "thumb": "https://i.ytimg.com/vi/2sA6inltsd0/maxresdefault.jpg",
+      "duracao": "02:03:26"
+    },
+    {
+      "name": "Band Jornalismo",
+      "subtitle": "[AO VIVO] Canal Livre recebe a economista Zeina Latif para analisar ajuste fiscal do Lula 4",
+      "time": "19:58",
+      "date": "2026-12-13",
+      "videoId": "ldnG3bxIi20",
+      "thumb": "https://i.ytimg.com/vi/ldnG3bxIi20/maxresdefault.jpg",
+      "duracao": "00:31:51"
     },
     {
       "name": "CNN Brasil",
@@ -554,7 +419,7 @@
       "date": "2026-12-13",
       "videoId": "FPqi9mfTqYw",
       "thumb": "https://i.ytimg.com/vi/FPqi9mfTqYw/maxresdefault.jpg",
-      "duracao": "02:11:55"
+      "duracao": "01:58:15"
     },
     {
       "name": "CNN Brasil",
@@ -564,15 +429,6 @@
       "videoId": "93DcvIEHcfI",
       "thumb": "https://i.ytimg.com/vi/93DcvIEHcfI/maxresdefault.jpg",
       "duracao": "00:43:30"
-    },
-    {
-      "name": "CNN Brasil",
-      "subtitle": "AO VIVO: CNN MADRUGADA - 13/12/2026",
-      "time": "22:45",
-      "date": "2026-12-13",
-      "videoId": "rosPlibq2tM",
-      "thumb": "https://i.ytimg.com/vi/rosPlibq2tM/maxresdefault.jpg",
-      "duracao": "00:28:10"
     },
     {
       "name": "CNN Brasil Money",
@@ -644,7 +500,7 @@
       "date": "2026-12-14",
       "videoId": "psPOLcFwb6o",
       "thumb": "https://i.ytimg.com/vi/psPOLcFwb6o/maxresdefault.jpg",
-      "duracao": "00:39:19"
+      "duracao": "00:51:32"
     },
     {
       "name": "CNN Brasil Money",
